@@ -1,0 +1,37 @@
+@use "@/scss/variables" as v;
+
+.footer {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 40rem;
+    position: sticky;
+    bottom: 0;
+    z-index: 1000;
+    background-color: white;
+    padding: 0.6rem;
+
+    .menCard {
+        display: flex;
+        flex-direction: row;
+        gap: 2rem;
+
+        .menuBar {
+            font-size: 1.5rem;
+            border-right: 1px solid rgb(219, 216, 216);
+        }
+    }
+
+    .checkoutBtn {
+        display: flex;
+        justify-self: flex-end;
+        align-items: center;
+        border-radius: 0.8rem;
+        border: none;
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+        color: aliceblue;
+        background-color: v.$primary-color;
+    }
+}

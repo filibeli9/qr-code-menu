@@ -1,0 +1,87 @@
+{
+  "categories": [
+    {
+      "name": "Breakfast",
+      "items": [
+        {
+          "image": "/images/breakfast/pancake-def.jpg",
+          "name": "Pancakes",
+          "description": "Fluffy pancakes served with syrup.",
+          "portions": [
+            { "size": 0.5, "price": 3.99 },
+            { "size": 1, "price": 7.98 },
+            { "size": 1.5, "price": 11.97 },
+            { "size": 2, "price": 15.96 }
+          ]
+        },
+        {
+          "name": "Omelette",
+          "description": "Three egg omelette with cheese and ham.",
+          "portions": [
+            { "size": 0.5, "price": 4.99 },
+            { "size": 1, "price": 9.98 },
+            { "size": 1.5, "price": 14.97 },
+            { "size": 2, "price": 19.96 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Drinks",
+      "items": [
+        {
+          "name": "Coffee",
+          "description": "Freshly brewed coffee.",
+          "portions": [
+            { "size": 0.5, "price": 1.99 },
+            { "size": 1, "price": 3.98 },
+            { "size": 1.5, "price": 5.97 },
+            { "size": 2, "price": 7.96 }
+          ]
+        },
+        {
+          "name": "Orange Juice",
+          "description": "Freshly squeezed orange juice.",
+          "portions": [
+            { "size": 0.5, "price": 2.99 },
+            { "size": 1, "price": 5.98 },
+            { "size": 1.5, "price": 8.97 },
+            { "size": 2, "price": 11.96 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burgers",
+      "items": []
+    },
+    {
+      "name": "Salads",
+      "items": []
+    },
+    {
+      "name": "Pizzas",
+      "items": []
+    },
+    {
+      "name": "Salads2",
+      "items": []
+    },
+    {
+      "name": "Salads3",
+      "items": []
+    },
+    {
+      "name": "Salads4",
+      "items": []
+    },
+    {
+      "name": "Salads5",
+      "items": []
+    },
+    {
+      "name": "Salads6",
+      "items": []
+    }
+  ]
+}
